@@ -31,8 +31,8 @@ final class MarketDataProvider {
             "DOGEUSDT", "ADAUSDT", "LINKUSDT", "AVAXUSDT", "LTCUSDT"
     );
     static final List<String> TWELVE_DATA_SYMBOLS = Arrays.asList(
-            "EUR/USD", "GBP/USD", "USD/JPY", "USD/CHF", "USD/CAD",
-            "AUD/USD", "NZD/USD", "EUR/JPY", "GBP/JPY", "XAU/USD"
+            "EUR/USD", "GBP/USD", "USD/JPY", "USD/CAD",
+            "AUD/USD", "EUR/JPY", "GBP/JPY", "XAU/USD"
     );
 
     static final class Bundle {

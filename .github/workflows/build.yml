@@ -16,8 +16,10 @@ jobs:
       - name: Unzip & Build APK
         run: |
           ZIP_FILE=$(ls *.zip | head -n 1)
-          echo "Found zip: $ZIP_FILE"
           unzip -o "$ZIP_FILE"
+          for f in *.java; do
+            [ -f "$f" ] && find MarketPulseScannerAndroid/app/src -name "$f" -exec cp -v "$f" {} \;
+          done
           cd MarketPulseScannerAndroid
           gradle assembleDebug
       - uses: actions/upload-artifact@v4
